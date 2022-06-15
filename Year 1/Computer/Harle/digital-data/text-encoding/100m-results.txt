@@ -1,0 +1,23 @@
+Eesti meistriv?æistlused;;;;;;;;	
+Kadrioru;;;;;;;;	
+M  100m;;;;;;;;	
+;;;;;;;;	
+;;;;;;;;	
+;;;;;;;;	
+Koht;Nr;V?æistleja;S?¬nniaeg;Klubi;Tulemus;Tuul;;Jooks	
+1;72;Karl Erik NAZAROV;17.03.1999;Audentese SK;10	81;-0.7;Q;1.jooks
+2;47;Henri SAI;04.12.2000;SK Altius;10	87;-0.4;Q;2.jooks
+3;81;Ken-Mark MINKOVSKI;13.10.2001;Audentese SK;10	95;-0.6;Q;3.jooks
+4;8;Hans-Christian HAUSENBERG;18.09.1998;Tartu SS Kalev;10	98;-0.6;Q;3.jooks
+5;138;Tanel VISNAP;23.09.1992;SK Maret-Sport;11	02;-0.7;Q;1.jooks
+6;135;S??ren J????RAS;03.08.1992;Kuusalu SK;11	03;-0.7;q;1.jooks
+7;141;Teet MEERITS;08.12.1989;Tartu ??. ASK;11	15;-0.6;q;3.jooks
+8;130;Severi J????RAS;10.04.1995;Kuusalu SK;11	18;-0.4;Q;2.jooks
+9;102;Mart MURU;10.11.1989;Audentese SK;11	29;-0.6;;3.jooks
+10;99;Mark HEIDMETS;23.10.2001;SK Elite Sport;11	37;-0.4;;2.jooks
+11;20;Albert ANNIM??E;27.02.2001;KJK Vike;11	41;-0.7;;1.jooks
+12;87;Kristen PETOLAI;22.08.1992;Tartu ??. ASK;11	43;-0.4;;2.jooks
+13;78;Kaspar GRAUEN;15.05.2002;Rapla JK;11	46;-0.6;;3.jooks
+14;65;Janno VEEORG;22.06.1994;Tartu ??. ASK;11	49;-0.4;;2.jooks
+15;18;Ahto KREE;31.05.1985;KJS Sakala;11	61;-0.6;;3.jooks
+;;;;;;;;	

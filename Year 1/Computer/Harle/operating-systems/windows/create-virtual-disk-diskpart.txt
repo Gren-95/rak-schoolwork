@@ -1,0 +1,15 @@
+CREATE VDISK FILE="c:\test.vhdx" MAXIMUM=1000
+attach vdisk
+select disk 1
+convert gpt
+create partition primary size=100
+format unit=16K label="Partition1" quick
+assign letter=k
+create partition primary size=100
+format fs=fat32 label="Partition2" quick
+assign letter=p
+create partition efi size=100
+format fs=fat32 quick
+create partition primary
+format unit=2048k label="Partition4" quick
+assign mount=C:\Mounted
