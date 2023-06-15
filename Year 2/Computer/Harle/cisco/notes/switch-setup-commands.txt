@@ -1,0 +1,21 @@
+enable
+	del .......... (kõik failid peale .bin)
+	reload
+conf t
+	hostname SW-10
+	enable secret Par240XXX
+	service password-encryption
+	username admin privilege 15 sec Par240XXX
+	ip domain-name Domeen.nimi
+	no ip domain-lookup
+interface vlan 1
+	ip address 192.168.0.69 255.255.255.0
+	no shut
+line vty 0 15
+	login local
+	transport input ssh
+	banner motd "motd banner"
+	ip ssh version 2
+	crypto key generate rsa
+interface range fa0/1 - 24
+	switchport access vlan 1

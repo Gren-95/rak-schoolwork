@@ -1,0 +1,120 @@
+# Networking Mind Map
+
+- Võrkude alused
+  - L1 Füüsiline kiht
+    - Kaabelmeedia
+      - Vasekeerupaar tehnoloogiad ja kategooriad
+        - CAT5
+        - CAT5E
+        - CAT6
+        - CAT6A
+        - CAT7
+        - CAT7A
+        - Kaablihülsid
+          - PVC
+          - LSZH
+          - Plenum
+          - Raiser
+          - UV ja ilmastikukindel
+          - tööstuslik õli ja kemikalikindel
+        - varjestused
+          - UTP
+          - STP
+          - SFTP
+          - FTP
+          - PiMF
+        - Pistikud ja pistikupesad
+          - RJ45
+          - GG45
+          - TERA
+          - varjestusega ja varjeta
+          - Modulaarsed
+          - 110 blokk
+          - 568A pistikuskeem
+          - 568B pistikuskeem
+          - Kaablite ja pesade testimine
+      - MDI, MDIX, Auto MDIX
+      - 802.3 ethernet tehnoloogiad
+      - Optilise kaabli tehnoloogiad
+      - Kaablipaigalduse alused
+        - Struktuurne kaabeldus
+          - Horisontaalkaabeldud
+          - Vertikaalkaabeldus
+        - Kaabelduse reeglid
+          - Pikkused
+          - Kaablivaru
+          - Sildistamine
+          - Testimine
+          - Painderaadius
+          - Kaablite organiseerimine
+      - Struktuurne kaabeldus
+      - Kaabelvõrgu seadmed
+    - Antennmeedia
+      - 802.11 tehnoloogiad
+      - Juhtmeta topoloogiad
+      - Antennvõrgu komponendid
+      - Raadioseadmed ja režiimid
+      - Raadiovõrkude paigalduse alused
+      - LOS
+  - L2 Andmelüli kiht
+    - Ethernet kaadri formaat
+    - CSMA/CD
+    - CSMA/CA
+    - Kaadrite lülitamine, L2 võrgulülitid
+    - MAC aadress
+    - ARP
+    - VLAN 802.1q
+  - L3 Võrgukiht
+    - IPv4 protokoll
+    - IPv6 protokoll
+    - IP aadress, võrgumask, võrgulüüs
+    - IP marsruutimine
+    - NAT
+    - PING
+    - Traceroute
+    - Marsruutimis protokollid
+  - L4 Transpordikiht
+    - TCP protokoll
+    - UDP protokoll
+    - Teenuste Pordid
+  - L5 Seansikiht
+    - Kolmepoolne kättlus
+    - Autentimine
+  - L6 Esitluskiht
+    - Andmeformaatide vormindamine
+    - Krüpteerimine
+  - L7 Rakenduskiht
+    - DHCP
+    - DNS
+    - HTTP
+    - POP3, IMAP, SMTP
+    - FTP
+    - ...
+  - Toetavad mõisted
+    - LAN
+    - WLAN
+    - WAN
+    - WWAN
+    - PAN/WPAN
+    - Packet
+    - Frame
+    - Node
+    - Crosstalk
+    - Ethernet
+    - Tx
+    - Rx
+    - EMI
+    - RFI
+    - Broadcast
+    - Unicast
+    - Multicast
+    - Client-Server
+    - P2P
+    - Aktiivkomponendid
+    - Passiivkomponendid
+    - NIC
+    - Signaali modulatsioon
+    - Topoloogiad
+    - Simplex
+    - Half duplex
+    - Full duplex

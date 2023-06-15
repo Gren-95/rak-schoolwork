@@ -1,0 +1,11 @@
+traceroute to google.com (216.58.209.174), 30 hops max, 60 byte packets
+ 1  _gateway (192.168.1.1)  9.284 ms  9.194 ms  9.167 ms
+ 2  * * *
+ 3  * * *
+ 4  kjj-bb3-ae-3-0.ee.estpak.ee (194.126.123.2)  9.015 ms kjj-bb3-ae-2-0.ee.estpak.ee (194.126.123.0)  8.991 ms kjj-bb3-ae-3-0.ee.estpak.ee (194.126.123.2)  8.974 ms
+ 5  tln-b3-link.ip.twelve99.net (62.115.34.133)  9.014 ms  8.926 ms  8.903 ms
+ 6  * * *
+ 7  hls-b3-link.ip.twelve99.net (62.115.112.36)  8.800 ms  8.780 ms  8.759 ms
+ 8  142.250.167.74 (142.250.167.74)  8.738 ms  8.717 ms  8.698 ms
+ 9  * * *
+10  142.250.37.81 (142.250.37.81)  9.879 ms hem09s02-in-f14.1e100.net (216.58.209.174)  9.855 ms  9.822 ms

@@ -1,0 +1,27 @@
+NAT - Network Address Translation (IPv4)
+
+Public IP - (IANA, registrid, ISP) Globaalselt unikaalne
+
+Special IP:
+127.0.0.0/8 LOOPBACK
+169.254.0.0/16 APIPA
+
+Private IP LAN võrkudes. Globaalselt mitte unikaalne, see ei ole WAN-is marsruuditav
+C klass    192.168.0.1/16
+
+
+ISP ip 89.123.16.4/30
+89.123.16.2    ISP Router
+89.123.16.3    Client Router
+
+2^2=4 1n, 2, 3, 4bc
+
+CR
+
+1INT 89.123.16.3/30
+
+NAT 192.168.0.2 tcp 1492    129.168.15 tcp 80
+
+2INT 89.123.0.1/24
+192.168.0.2-192.168.0.254
+ 

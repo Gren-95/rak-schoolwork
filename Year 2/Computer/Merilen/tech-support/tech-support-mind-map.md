@@ -1,0 +1,46 @@
+# IT Tech Support Mind Map
+
+- Types of tech support
+  - Costomer service
+  - Software specialist
+  - Hardware specialist
+  - Tech support
+- Qualifications
+  - The ability to work well with others
+  - Knowlage of OS, hardware and software
+  - Analithical thinking
+  - Costomer service
+  - Good verbal communication skills
+  - Flexible, open to change
+- Working hours
+  - ~41h in a week (IT VARIES FROM JOB TO JOB)
+- Salary
+  - Estonia
+    - (Monthly) 1055 - 2041
+      - (Yearly) 16080 - 36876
+  - Canada
+    - (Yearly average) 54 552
+  - USA
+    - (Yearly average) 46 382
+- Possible careers
+  - In the fiels of it support, it is possible to work in any enterprise where there is a section on IT
+  - Network engeneer
+  - Software developer
+- Duties
+  - Analizyzing, troubleshooting and evaluating issues
+  - This role may support internal clients, helping to keep employees productive, or external customers of a company, helping them via the telephone or webchat.
+  - Creating documentation
+  - Cable managment
+  - Cable terminating
+  - Cleaning computers
+  - Monitoring, maintaing pcs and networks
+  - Responding in a timely manner
+- Places of employment
+  - Helpdesk
+  - Desktop support technitian
+  - IT support technitian
+  - Tech support spetialist
+  - Desktop support analyst
+  - Technical support engeneer
+  - PC support associate
+  - Field service technitian
