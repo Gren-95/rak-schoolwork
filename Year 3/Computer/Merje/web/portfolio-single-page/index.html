@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="et">
+  <head>
+      <meta charset="UTF-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <link rel="stylesheet" href="./css.css">
+      <link rel="preconnect" href="https://fonts.googleapis.com">
+      <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+      <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+      <title>Portfell</title>
+  </head>
+    <body>
+      <ul class="tabs">
+        <li class="tab">
+          &#129302; Minust
+        </li>
+        <li class="tab">
+          &#127979;  Resümee
+        </li>
+        <li class="tab">
+          &#128462;  Portfell
+        </li>
+        <!--<li class="tab">3D Modelleerimine</li>-->
+      </ul>
+    
+      <div class="content active">
+        <div>
+            <img id="me" src="./src/images/me.png" width="40%">
+            <h1 id="Main_title" data-value="Efe Marko Güldere"> Efe Marko Güldere</h1>
+          </div>  
+            <p>
+              Olen võimeline pakkuma kesktasemel probleemilahendusoskusi oma klientidele.
+              Lisaks suudan otsida täiendavat infot, et teha oma tööd efektiivselt. 
+              Mul on kiire reageerimisvõime probleemide ilmumisel ja nende lahendamisel.<br><br>
+              Minu suurim unistus on saada Linuxi serverite administraatoriks. 
+              Olen valmis pühenduma Linuxi serverite teenuste püstitamisele ning vajadusel olen valmis selleks lisaks õppima.<br><br>
+              Minu tugevad küljed hõlmavad ausust ja kohusetundlikkust. 
+              Olen täpne ning pean kinni seatud tähtaegadest. 
+              Suudan mõelda nii inglise kui eesti keeles paralleelselt, omades uudishimu erinevate valdkondade vastu. 
+              Olen rahuarmastav ja hindan huumorit.<br><br>
+              Mis puudutab nõrkusi, siis olen mõnikord tundlik taustamüra suhtes teatud olukordades.
+            </p>
+              <a href="./src/pdf/CV 18.09.2023 - Efe Marko Güldere.pdf" class="cvbutton">Ava CV</a>
+
+              
+            </div>
+            <div class="content">
+              Content for Tab 2
+            </div>
+            <div class="content">
+              Content for Tab 3
+            </div>
+            <script>
+            const tabs = document.querySelectorAll('.tab');
+            const contents = document.querySelectorAll('.content');
+            
+            tabs.forEach((tab, index) => {
+              tab.addEventListener('click', () => {
+                tabs.forEach(t => t.classList.remove('active'));
+                contents.forEach(c => c.classList.remove('active'));
+                tab.classList.add('active');
+                contents[index].classList.add('active');
+              });
+            });
+
+
+/* -- Text effect -- */
+
+const letters = "ABCDEFGHIJKLMNOPQRSTUVWXYZ";
+
+let interval = null;
+
+document.querySelector("h1").onmouseover = event => {  
+  let iteration = 0;
+  
+  clearInterval(interval);
+  
+  interval = setInterval(() => {
+    event.target.innerText = event.target.innerText
+      .split("")
+      .map((letter, index) => {
+        if(index < iteration) {
+          return event.target.dataset.value[index];
+        }
+      
+        return letters[Math.floor(Math.random() * 26)]
+      })
+      .join("");
+    
+    if(iteration >= event.target.dataset.value.length){ 
+      clearInterval(interval);
+    }
+    
+    iteration += 1 / 3;
+  }, 30);
+}
+            </script>
+    </body>
+</html>

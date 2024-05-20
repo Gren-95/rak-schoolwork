@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScripti Ülesanded</title>
+</head>
+
+<body>
+    <h1>JavaScripti Ülesanded</h1>
+
+    <!-- Ülesanne 1 -->
+    <h2>Ülesanne 1</h2>
+    <label for="numberInput">Sisesta arv:</label>
+    <input type="number" id="numberInput">
+    <button onclick="checkNumber()">Kontrolli</button>
+    <p id="result1"></p>
+
+    <!-- Ülesanne 2 -->
+    <h2>Ülesanne 2</h2>
+    <button onclick="findLargestNumber()">Leia suurim arv</button>
+    <p id="result2"></p>
+
+    <!-- Ülesanne 3 -->
+    <h2>Ülesanne 3</h2>
+    <div id="quiz"></div>
+    <button onclick="checkQuiz()">Kontrolli</button>
+    <p id="result3"></p>
+
+    <!-- Ülesanne 4 -->
+    <h2>Ülesanne 4</h2>
+    <label for="palindromeInput">Sisesta tekst:</label>
+    <input type="text" id="palindromeInput">
+    <button onclick="checkPalindrome()">Kontrolli</button>
+    <p id="result4"></p>
+
+    <script>
+        // Ülesanne 1
+        function checkNumber() {
+            let num = parseInt(document.getElementById("numberInput").value);
+            let result1 = document.getElementById("result1");
+
+            if (num >= 1 && num <= 100 && num % 7 === 0) {
+                result1.textContent = "1. Sisestatud arv on vahemikus 1 kuni 100 ja jagub 7-ga.";
+            } else if (num < 100 || num > 200) {
+                result1.textContent = "2. Sisestatud arv on alla 100 või üle 200.";
+            } else {
+                result1.textContent = "Arv ei vasta tingimustele!";
+            }
+        }
+
+
+        // Ülesanne 2
+        function findLargestNumber() {
+            let largest = Number.MIN_SAFE_INTEGER;
+            for (let i = 0; i < 10; i++) {
+                let num = parseInt(prompt("Sisesta arv:"));
+                if (num > largest) {
+                    largest = num;
+                }
+            }
+            document.getElementById("result2").textContent = "Suurim arv on: " + largest;
+        }
+
+        // Ülesanne 3
+        const questions = [
+            {
+                question: "Mis on JavaScripti peamine eesmärk?",
+                options: ["A. Luua dünaamilisi veebilehti", "B. Kujundada graafilisi kasutajaliideseid", "C. Hallata andmebaase", "D. Teostada operatsioonisüsteemi tasemel ülesandeid"],
+                correctAnswer: "A"
+            },
+            {
+                question: "Mis tüüpi keel on JavaScript?",
+                options: ["A. Tõlkimise keel", "B. Kompilaatorikeel", "C. Skriptimiskeel", "D. Masinkoodikeel"],
+                correctAnswer: "C"
+            },
+            {
+                question: "Mis tüüpi andmetüüp on 'null'?",
+                options: ["A. Number", "B. String", "C. Objekt", "D. Boolean"],
+                correctAnswer: "C"
+            },
+            {
+                question: "Milline tsükkel käib läbi massiivi iga elemendi?",
+                options: ["A. for-tsükkel", "B. while-tsükkel", "C. do-while-tsükkel", "D. forEach-tsükkel"],
+                correctAnswer: "D"
+            },
+            {
+                question: "Mis meetodit kasutatakse JavaScriptis teksti pikkuse leidmiseks?",
+                options: ["A. length()", "B. count()", "C. size()", "D. getSize()"],
+                correctAnswer: "A"
+            }
+        ];
+
+        let quizHTML = "";
+        questions.forEach((q, index) => {
+            quizHTML += "<h3>Küsimus " + (index + 1) + ": " + q.question + "</h3>";
+            q.options.forEach((option, i) => {
+                quizHTML += "<input type='radio' name='q" + index + "' value='" + String.fromCharCode(65 + i) + "'>" + option + "<br>";
+            });
+        });
+        document.getElementById("quiz").innerHTML = quizHTML;
+
+        function checkQuiz() {
+            let score = 0;
+            questions.forEach((q, index) => {
+                let selectedOption = document.querySelector("input[name='q" + index + "']:checked");
+                if (selectedOption) {
+                    if (selectedOption.value === q.correctAnswer) {
+                        score++;
+                    }
+                }
+            });
+            document.getElementById("result3").textContent = "Tulemus: " + score + " õigest vastusest 5-st.";
+        }
+
+        // Ülesanne 4
+        function checkPalindrome() {
+            let str = document.getElementById("palindromeInput").value;
+            let result4 = document.getElementById("result4");
+            if (isPalindrome(str)) {
+                result4.textContent = "Tekst on palindroom!";
+            } else {
+                result4.textContent = "Tekst ei ole palindroom!";
+            }
+        }
+
+        function isPalindrome(str) {
+            str = str.toLowerCase().replace(/\s/g, '');
+            for (let i = 0; i < str.length / 2; i++) {
+                if (str[i] !== str[str.length - 1 - i]) {
+                    return false;
+                }
+            }
+            return true;
+        }
+    </script>
+</body>
+
+</html>

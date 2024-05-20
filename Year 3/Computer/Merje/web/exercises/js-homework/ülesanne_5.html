@@ -1,0 +1,41 @@
+<script>
+  function analüüsiIsikukood(isikukood) {
+    if (isikukood.length !== 11) { return "Isikukood peab olema 11 numbrit pikk!"; }
+
+    var sugu = isikukood[0] % 2 === 0 ? "Naine" : "Mees";
+    var sajand = parseInt(isikukood[0]) < 3 ? "20. sajand" : "21. sajand";
+
+    var sünniaasta = parseInt(isikukood.substr(1, 2));
+    var sünnikuu = parseInt(isikukood.substr(3, 2));
+    var sünnikuupäev = parseInt(isikukood.substr(5, 2));
+    var sünniKuupäevString =
+      ("0" + sünnikuupäev).slice(-2) + "." +
+      ("0" + sünnikuu).slice(-2) + "." +
+      (sajand === "20. sajand" ? "19" : "20") +
+      ("00" + sünniaasta).slice(-2);
+
+    var sünnikuupäevMillis = new Date(
+      (sajand === "20. sajand" ? 1900 : 2000) + sünniaasta,
+      sünnikuu - 1, sünnikuupäev);
+    var täpneVanusMillis = Date.now() - sünnikuupäevMillis.getTime();
+    var täpneVanusTäispäevades = Math.floor(täpneVanusMillis / (1000 * 60 * 60 * 24));
+    var täpneVanusAastates = Math.floor(täpneVanusTäispäevades / 365);
+    var täisaastad = Math.floor(täpneVanusAastates);
+    var ülejäänudPäevad = Math.floor((täpneVanusTäispäevades - täisaastad * 365) % 365);
+    var elunumber = sünniaasta * sünnikuu * sünnikuupäev;
+    var elukvaliteet = [];
+    for (var i = 0; i <= täpneVanusAastates; i += 12) { elukvaliteet.push(Math.floor(elunumber / 12)); }
+    var väljund = "Sugu: " + sugu + "\n";
+    väljund += "Sajand: " + sajand + "\n";
+    väljund += "Sündimise kuupäev: " + sünniKuupäevString + "\n";
+    väljund += "Täpne vanus: " + täisaastad + " aastat ja " + ülejäänudPäevad + " päeva\n";
+    väljund += "Elukvaliteet igas 12 aasta tagant:\n";
+    for (var j = 0; j < elukvaliteet.length; j++) { väljund += j * 12 + "-aastaselt oli elukvaliteet " + elukvaliteet[j] + "\n"; }
+    return väljund;
+  }
+
+  var isikukood = prompt("Palun sisestage oma isikukood:");
+  var tulemus = analüüsiIsikukood(isikukood);
+  var tulemuseJagatud = tulemus.split("\n");
+  for (var k = 0; k < tulemuseJagatud.length; k++) { document.write(tulemuseJagatud[k] + "<br>"); }
+</script>
