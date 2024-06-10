@@ -1,0 +1,56 @@
+services:
+  mariadb:
+    image: mariadb:latest
+    environment:
+      MYSQL_ROOT_PASSWORD: ${IMS_DB_PASSWORD}
+    volumes:
+      - mariadb_data:/var/lib/mysql
+      - ./sql_scripts/inventory.sql:/docker-entrypoint-initdb.d/inventory.sql
+      - ./sql_scripts/it.sql:/docker-entrypoint-initdb.d/it.sql
+    restart: always
+    networks:
+      - database
+  phpmyadmin:
+    image: phpmyadmin/phpmyadmin:latest
+    environment:
+      PMA_HOST: mariadb
+    ports:
+      - 8080:80
+    depends_on:
+      - mariadb
+    restart: always
+    networks:
+      - database
+  apache:
+    build:
+      context: .
+      dockerfile: dockerfile
+    container_name: inventory_apache
+    volumes:
+      - ./inventory:/var/www/html
+    ports:
+      - "80:80"
+    environment:
+      IMS_DB_CONNECTION: ${IMS_DB_CONNECTION}
+      IMS_DB_HOST: ${IMS_DB_HOST}
+      IMS_DB_PORT: ${IMS_DB_PORT}
+      IMS_DB_DATABASE: ${IMS_DB_DATABASE}
+      IMS_DB_USERNAME: ${IMS_DB_USERNAME}
+      IMS_DB_PASSWORD: ${IMS_DB_PASSWORD}
+      PMS_DB_CONNECTION: ${PMS_DB_CONNECTION}
+      PMS_DB_HOST: ${PMS_DB_HOST}
+      PMS_DB_PORT: ${PMS_DB_PORT}
+      PMS_DB_DATABASE: ${PMS_DB_DATABASE}
+      PMS_DB_USERNAME: ${PMS_DB_USERNAME}
+      PMS_DB_PASSWORD: ${PMS_DB_PASSWORD}
+    depends_on:
+      - mariadb
+    networks:
+      - database
+volumes:
+  mariadb_data:
+networks:
+  database:
+    name: database
+    attachable: true
+    external: true
