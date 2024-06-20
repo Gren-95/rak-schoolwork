@@ -1,5 +1,7 @@
 # School Years at Rakvere Ametikool (IT21, 2021 to 2024)
 
+![Top language](https://img.shields.io/github/languages/top/Gren-95/rak-schoolwork) ![Languages](https://img.shields.io/github/languages/count/Gren-95/rak-schoolwork) ![Repo size](https://img.shields.io/github/repo-size/Gren-95/rak-schoolwork) ![Last commit](https://img.shields.io/github/last-commit/Gren-95/rak-schoolwork)
+
 Schoolwork, notes and study materials by Efe Marko Güldere from the junior IT systems specialist course. Most of the content is in Estonian. Computer classes are sorted by teacher, and each folder below has its own readme.
 
 ## Contents
