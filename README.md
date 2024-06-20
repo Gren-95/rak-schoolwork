@@ -86,8 +86,13 @@ Schoolwork, notes and study materials by Efe Marko Güldere from the junior IT s
         └── Merje/
 ```
 
-## Before sharing
+## License and credits
 
-Contact details, ID codes and other people's names have been removed from the personal files. Teachers' own materials still credit their authors. Check these before publishing:
+My own work in this repository (notes, write-ups, diagrams, scripts and labs) is licensed under [Creative Commons Attribution 4.0 International](LICENSE) (CC BY 4.0).
 
-- Materials by teachers and publishers, which belong to them
+Some files are not mine and are not covered by that license:
+
+- Slides, guides and worksheets by teachers at Rakvere Ametikool, kept with their permission and still crediting their authors.
+- Materials by publishers and vendors, used for study and credited where they appear.
+
+Personal details (contact information, ID codes and other people's names) have been removed from the shared files; only my own name remains.
